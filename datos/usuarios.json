@@ -1,0 +1,36 @@
+{
+  "login_exitoso": [
+    {
+      "descripcion": "Usuario estándar válido",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "url_esperada": "/inventory.html"
+    }
+  ],
+  "login_invalido": [
+    {
+      "descripcion": "Usuario bloqueado",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "error_esperado": "Sorry, this user has been locked out."
+    },
+    {
+      "descripcion": "Credenciales inexistentes",
+      "username": "usuario_invalido",
+      "password": "password_incorrecta",
+      "error_esperado": "Username and password do not match any user in this service"
+    },
+    {
+      "descripcion": "Usuario vacío",
+      "username": "",
+      "password": "secret_sauce",
+      "error_esperado": "Username is required"
+    }
+  ],
+  "checkout_datos": {
+    "first_name": "Gisele",
+    "last_name": "Valdiviezo",
+    "postal_code": "1400",
+    "mensaje_confirmacion": "Thank you for your order!"
+  }
+}
