@@ -73,3 +73,84 @@
 2026-12-09 22:46:03 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
 2026-12-09 22:46:03 | INFO     | LoginPage | Mensaje de error detectado en login: 'Epic sadface: Username is required'
 2026-12-09 22:46:03 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:53:09 | INFO     | test_posts_api | Consultando GET /posts/1 en JSONPlaceholder...
+2026-12-09 22:53:09 | INFO     | test_posts_api | Validación de GET /posts/1 exitosa.
+2026-12-09 22:53:09 | INFO     | test_posts_api | Enviando POST /posts para crear un nuevo recurso...
+2026-12-09 22:53:09 | INFO     | test_posts_api | Recurso creado con ID 101. Verificando colección /posts...
+2026-12-09 22:53:09 | INFO     | test_posts_api | Enviando DELETE /posts/1...
+2026-12-09 22:53:09 | INFO     | test_posts_api | Verificando GET sobre recurso inexistente /posts/999999...
+2026-12-09 22:53:49 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:53:50 | INFO     | test_flujo_compra_ui | Ejecutando prueba de navegación y catálogo.
+2026-12-09 22:53:50 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:53:51 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'standard_user'
+2026-12-09 22:53:51 | INFO     | LoginPage | Escribiendo 'standard_user' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:53:51 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:53:51 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:53:51 | INFO     | InventoryPage | Primer producto -> Nombre: Sauce Labs Backpack | Precio: $29.99
+2026-12-09 22:53:51 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:53:58 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:53:59 | INFO     | test_flujo_compra_ui | Ejecutando prueba de agregar producto al carrito.
+2026-12-09 22:53:59 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:53:59 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'standard_user'
+2026-12-09 22:53:59 | INFO     | LoginPage | Escribiendo 'standard_user' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:53:59 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:53:59 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:00 | INFO     | InventoryPage | Primer producto -> Nombre: Sauce Labs Backpack | Precio: $29.99
+2026-12-09 22:54:00 | INFO     | InventoryPage | Haciendo clic en ('xpath', "//button[contains(@data-test, 'add-to-cart')]") (agregar primer producto al carrito)
+2026-12-09 22:54:00 | INFO     | InventoryPage | Haciendo clic en ('class name', 'shopping_cart_link') (ir al carrito)
+2026-12-09 22:54:00 | INFO     | CartPage | Producto visible en el carrito: True
+2026-12-09 22:54:00 | INFO     | CartPage | Productos en carrito: ['Sauce Labs Backpack']
+2026-12-09 22:54:00 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:54:06 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:54:07 | INFO     | test_flujo_compra_ui | Ejecutando prueba E2E completa de checkout.
+2026-12-09 22:54:07 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:54:07 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'standard_user'
+2026-12-09 22:54:07 | INFO     | LoginPage | Escribiendo 'standard_user' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:54:07 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:54:07 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:08 | INFO     | InventoryPage | Haciendo clic en ('xpath', "//button[contains(@data-test, 'add-to-cart')]") (agregar primer producto al carrito)
+2026-12-09 22:54:08 | INFO     | InventoryPage | Haciendo clic en ('class name', 'shopping_cart_link') (ir al carrito)
+2026-12-09 22:54:08 | INFO     | CartPage | Haciendo clic en ('id', 'checkout') (botón checkout)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Completando datos de envío en checkout...
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Escribiendo 'Gisele' en ('id', 'first-name') (nombre)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Escribiendo 'Valdiviezo' en ('id', 'last-name') (apellido)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Escribiendo '1400' en ('id', 'postal-code') (código postal)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Haciendo clic en ('id', 'continue') (continuar checkout)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Haciendo clic en ('id', 'finish') (finalizar compra)
+2026-12-09 22:54:08 | INFO     | CheckoutPage | Mensaje de confirmación de compra: 'Thank you for your order!'
+2026-12-09 22:54:08 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:54:14 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:54:15 | INFO     | test_login_ui | Iniciando caso positivo de login: Usuario estándar válido
+2026-12-09 22:54:15 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:54:16 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'standard_user'
+2026-12-09 22:54:16 | INFO     | LoginPage | Escribiendo 'standard_user' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:54:16 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:54:16 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:16 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:54:23 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:54:24 | INFO     | test_login_ui | Iniciando caso negativo de login: Usuario bloqueado
+2026-12-09 22:54:24 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:54:24 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'locked_out_user'
+2026-12-09 22:54:24 | INFO     | LoginPage | Escribiendo 'locked_out_user' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:54:24 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:54:24 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:24 | INFO     | LoginPage | Mensaje de error detectado en login: 'Epic sadface: Sorry, this user has been locked out.'
+2026-12-09 22:54:24 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:54:30 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:54:31 | INFO     | test_login_ui | Iniciando caso negativo de login: Credenciales inexistentes
+2026-12-09 22:54:31 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:54:31 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: 'usuario_invalido'
+2026-12-09 22:54:32 | INFO     | LoginPage | Escribiendo 'usuario_invalido' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:54:32 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:54:32 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:32 | INFO     | LoginPage | Mensaje de error detectado en login: 'Epic sadface: Username and password do not match any user in this service'
+2026-12-09 22:54:32 | INFO     | conftest | Cerrando navegador Chrome...
+2026-12-09 22:54:38 | INFO     | conftest | Inicializando navegador Chrome...
+2026-12-09 22:54:39 | INFO     | test_login_ui | Iniciando caso negativo de login: Usuario vacío
+2026-12-09 22:54:39 | INFO     | LoginPage | Navegando a la URL: https://www.saucedemo.com/
+2026-12-09 22:54:39 | INFO     | LoginPage | Intentando iniciar sesión con el usuario: ''
+2026-12-09 22:54:39 | INFO     | LoginPage | Escribiendo '' en ('id', 'user-name') (campo usuario)
+2026-12-09 22:54:39 | INFO     | LoginPage | Escribiendo '********' en ('id', 'password') (campo contraseña)
+2026-12-09 22:54:39 | INFO     | LoginPage | Haciendo clic en ('id', 'login-button') (botón login)
+2026-12-09 22:54:39 | INFO     | LoginPage | Mensaje de error detectado en login: 'Epic sadface: Username is required'
+2026-12-09 22:54:39 | INFO     | conftest | Cerrando navegador Chrome...
